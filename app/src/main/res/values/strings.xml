@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Group Checker</string>
+    <string name="accessibility_service_description">Automates Facebook feed scrolling and uses ML Kit to detect phones in posts. Pauses when a phone is detected and plays an alert sound.</string>
+</resources>
